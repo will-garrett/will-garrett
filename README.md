@@ -38,6 +38,7 @@ I build agentic systems, distributed services, and thoughtfully engineered open-
 | **[awesome-ai](https://github.com/will-garrett/awesome-ai)** | Python | Curated, automatically validated directory of 527+ AI engineering tools across 16 categories (local models, MCPs, coding agents, harness engineering, ontologies, evals, and more). |
 | **[proof-carrying-ontology-rag](https://github.com/will-garrett/proof-carrying-ontology-rag)** | Python | Proof-carrying ontology RAG workbench combining LinkML/SHACL validation, Open Ontologies, OntoGPT, Lean 4 derivation certificates, and Arize Phoenix tracing. |
 | **[debugpy-mcp](https://github.com/will-garrett/debugpy-mcp)** | Python | Model Context Protocol (MCP) server for `debugpy`, giving AI agents interactive Python debugging. |
+| **[agentic-video-clipper](https://github.com/will-garrett/agentic-video-clipper)** | Python | 100% local agentic video & voice clipper combining Ollama, VoiceStudio, Orkas VideoStudio, and FFmpeg MCP for offline 9:16 highlight generation. |
 | **[graia-erp](https://github.com/will-garrett/graia-erp)** | Python | Agentic ERP solution set in the world of Warhammer 40k. |
 | **[Will Save the RAG](https://github.com/will-save/will-save-the-rag)** | Python | Retrieval Augmented Generation built from [Will Save the Podcast](https://www.willsavethepodcast.com) transcripts. |
 | **[Will Save the Transcriber](https://github.com/will-save/will-save-the-transcriber)** | Python | Episode transcription scraper for Will Save the Podcast. |
@@ -138,6 +139,7 @@ I build agentic systems, distributed services, and thoughtfully engineered open-
 ![Jaeger](https://img.shields.io/badge/Jaeger-66CFE3?style=flat-square&logo=jaeger&logoColor=black)
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square)
 ![Vitest](https://img.shields.io/badge/Vitest-00FF74?style=flat-square&logo=vitest&logoColor=black)
+![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white)
 ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
 ![Turborepo](https://img.shields.io/badge/Turborepo-FF1E56?style=flat-square&logo=turborepo&logoColor=white)
 ![pnpm](https://img.shields.io/badge/pnpm-F69220?style=flat-square&logo=pnpm&logoColor=white)
