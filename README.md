@@ -1,73 +1,128 @@
-## Hi there 👋 I'm Will!
+<!--
+  Profile README for github.com/will-garrett
+  Light/dark banner via prefers-color-scheme; flat-square badges only.
+-->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
+    <img src="./assets/banner-light.svg" alt="William Garrett — Tech Lead, Full Stack, AI/ML, Systems Architecture" width="100%" />
+  </picture>
+</p>
 
-### A Little About Me
-I'm an experienced Tech Lead / Engineering Manager, Full Stack Software Engineer, Data Scientist, Systems Architect, and AI/ML Engineer, based in Los Angeles, CA.
+<p align="center">
+  <a href="https://willgarrett.io"><img src="https://img.shields.io/badge/Website-willgarrett.io-0f766e?style=flat-square" alt="Website" /></a>
+  <a href="https://github.com/will-garrett"><img src="https://img.shields.io/badge/GitHub-will--garrett-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.willsavethepodcast.com"><img src="https://img.shields.io/badge/Podcast-Will%20Save%20the%20Podcast-1d4ed8?style=flat-square" alt="Will Save the Podcast" /></a>
+  <img src="https://img.shields.io/badge/Based%20in-Los%20Angeles%2C%20CA-64748b?style=flat-square" alt="Los Angeles, CA" />
+</p>
 
-You can learn more about my work and interests on my [**website** _(willgarrett.io_)](http://willgarrett.io)
+---
 
-![http://willgarrett.io](https://img.shields.io/website?url=http%3A%2F%2Fwww.willgarrett.io&up_message=online&down_message=offline&label=status&link=https%3A%2F%2Fwillgarrett.io&style=for-the-badge
-)
+### About
 
+Tech Lead / Engineering Manager, Full Stack Software Engineer, Data Scientist, Systems Architect, and AI/ML Engineer based in **Los Angeles, CA**.
 
-## Skills, Languages, Tools, and Technologies
-Here is an incomplete list of skills, services, technologies, and languages, I regularly use _(in no particular order)_
+I build agentic systems, distributed services, and thoughtfully engineered open-source tools — from formal verification and RAG workbenches to field-service platforms and observability stacks.
 
-![https://www.geeksforgeeks.org/system-design/what-is-system-design-learn-system-design/](http://img.shields.io/badge/Systems_Design-orange?logo=data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNTEyIDUxMiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBkPSJtNDg4LjYgMjUwLjItOTYuNi0zNi4ydi0xMDguNWMwLTE1LTkuMy0yOC40LTIzLjQtMzMuN2wtMTAwLTM3LjVjLTguMS0zLjEtMTcuMS0zLjEtMjUuMyAwbC0xMDAgMzcuNWMtMTQuMSA1LjMtMjMuNCAxOC43LTIzLjQgMzMuN3YxMDguNWwtOTYuNiAzNi4yYy0xNCA1LjMtMjMuMyAxOC43LTIzLjMgMzMuN3YxMTAuMWMwIDEzLjYgNy43IDI2LjEgMTkuOSAzMi4ybDEwMCA1MGMxMC4xIDUuMSAyMi4xIDUuMSAzMi4yIDBsMTAzLjktNTIgMTAzLjkgNTJjMTAuMSA1LjEgMjIuMSA1LjEgMzIuMiAwbDEwMC01MGMxMi4yLTYuMSAxOS45LTE4LjYgMTkuOS0zMi4ydi0xMTAuMWMwLTE1LTkuMy0yOC40LTIzLjQtMzMuN3ptLTEzMC42LTM1LjQtODUgMzEuOXYtNjguMmw4NS0zN3ptLTIwNC0xMTAuNyAxMDItMzguMiAxMDIgMzguMnYuNmwtMTAyIDQxLjQtMTAyLTQxLjR6bTg0IDI5MS4xLTg1IDQyLjV2LTc5LjFsODUtMzguOHptMC0xMTItMTAyIDQxLjQtMTAyLTQxLjR2LS42bDEwMi0zOC4yIDEwMiAzOC4yem0yNDAgMTEyLTg1IDQyLjV2LTc5LjFsODUtMzguOHptMC0xMTItMTAyIDQxLjQtMTAyLTQxLjR2LS42bDEwMi0zOC4yIDEwMiAzOC4yeiIvPjwvc3ZnPg==&style=for-the-badge)
-![https://www.geeksforgeeks.org/devops/what-is-ci-cd/](http://img.shields.io/badge/CI/CD-white?logo=data:image/svg+xml;base64,PHN2ZyBoZWlnaHQ9IjQ4IiB2aWV3Qm94PSIwIDAgNDggNDgiIHdpZHRoPSI0OCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBkPSJtMCAwaDQ4djQ4aC00OHoiIGZpbGw9Im5vbmUiLz48cGF0aCBkPSJtNDMuOSAyNGEyIDIgMCAwIDEgMiAyLjIgMjIgMjIgMCAwIDEgLTIxLjkgMTkuOCAyMi4zIDIyLjMgMCAwIDEgLTE1LjYtNi40bC0xLjcgMS43YTEgMSAwIDAgMSAtMS43LS43di0xMS42aDExLjZhMSAxIDAgMCAxIC43IDEuN2wtMS44IDEuOGExMiAxMiAwIDAgMCAyMC40LTYuOCAyIDIgMCAwIDEgMi0xLjcgMiAyIDAgMCAxIDEuOSAyLjMgMTYgMTYgMCAwIDEgLTI3LjEgOWwtMS40IDEuNGExNy42IDE3LjYgMCAwIDAgMTIuNyA1LjMgMTggMTggMCAwIDAgMTcuOS0xNi4yIDIgMiAwIDAgMSAyLTEuOHoiLz48cGF0aCBkPSJtNDMgNy40djExLjZoLTExLjZhMSAxIDAgMCAxIC0uNy0xLjdsMS44LTEuOGExMiAxMiAwIDAgMCAtMjAuNCA2LjggMiAyIDAgMCAxIC0yIDEuNyAyIDIgMCAwIDEgLTEuOS0yLjMgMTYgMTYgMCAwIDEgMjcuMS05bDEuNC0xLjRhMTcuNiAxNy42IDAgMCAwIC0xMi43LTUuMyAxOCAxOCAwIDAgMCAtMTcuOSAxNi4yIDIgMiAwIDAgMSAtMiAxLjggMiAyIDAgMCAxIC0yLTIuMiAyMiAyMiAwIDAgMSAyMS45LTE5LjggMjIuMyAyMi4zIDAgMCAxIDE1LjYgNi40bDEuNy0xLjdhMSAxIDAgMCAxIDEuNy43eiIvPjxwYXRoIGQ9Im0yNCAyMmEyIDIgMCAxIDEgLTIgMiAyIDIgMCAwIDEgMi0ybTAtNGE2IDYgMCAxIDAgNiA2IDYgNiAwIDAgMCAtNi02eiIvPjwvc3ZnPg==&style=for-the-badge)
-![https://en.wikipedia.org/wiki/Linux](https://img.shields.io/badge/Linux-black?logo=Linux&logoColor=white&style=for-the-badge)
-![https://www.typescriptlang.org/](https://img.shields.io/badge/Typescript-blue?logo=typescript&logoColor=white&style=for-the-badge)
-![https://developer.mozilla.org/en-US/docs/Web/JavaScript](https://img.shields.io/badge/Javascript-yellow?logo=javascript&logoColor=white&style=for-the-badge)
-![https://www.python.org/](https://img.shields.io/badge/Python-forestgreen?logo=python&logoColor=white&style=for-the-badge)
-![https://go.dev/](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white&style=for-the-badge)
-![https://www.rust-lang.org/](https://img.shields.io/badge/Rust-black?logo=rust&logoColor=white&style=for-the-badge)
-![https://odin-lang.org/](https://img.shields.io/badge/Odin-3882D6?logo=odin&logoColor=white&style=for-the-badge)
-![https://react.dev/](https://img.shields.io/badge/React-black?logo=react&logoColor=61dafb&style=for-the-badge)
-![https://nextjs.org/](https://img.shields.io/badge/Next.js-green?logo=nextdotjs&style=for-the-badge)
-![https://www.php.net/](https://img.shields.io/badge/PHP-777bb4?logo=php&logoColor=white&style=for-the-badge)
-![https://laravel.com/](https://img.shields.io/badge/Laravel-FF2D20?logo=laravel&logoColor=white&style=for-the-badge)
-![https://rubyonrails.org/](https://img.shields.io/badge/Ruby_on_Rails-CC342D?logo=rubyonrails&style=for-the-badge)
-![https://nodejs.org](https://img.shields.io/badge/Node.js-5FA04E?logoColor=white&logo=nodedotjs&style=for-the-badge)
-![https://nodejs.org/en/learn/typescript/introduction](https://img.shields.io/badge/TS--Node-3178c6?logo=ts-node&logoColor=white&style=for-the-badge)
-![https://www.mysql.com/](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white&style=for-the-badge)
-![https://www.postgresql.org/](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white&style=for-the-badge)
-![https://www.mongodb.com/](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white&style=for-the-badge)
-![https://neo4j.com/](https://img.shields.io/badge/Neo4j-4581C3?logo=neo4j&logoColor=white&style=for-the-badge)
-![https://redis.io/](https://img.shields.io/badge/Redis-red?logo=redis&logoColor=white&style=for-the-badge)
-![https://www.elastic.co](https://img.shields.io/badge/Elastic-005571?logo=elastic&logoColor=white&style=for-the-badge)
-![https://nats.io/](https://img.shields.io/badge/NATS-27AAE1?logo=natsdotio&logoColor=white&style=for-the-badge)
-![https://www.rabbitmq.com/](https://img.shields.io/badge/RabbitMQ-FF6600?logo=rabbitmq&logoColor=white&style=for-the-badge)
-![https://kafka.apache.org/](https://img.shields.io/badge/Kafka-231F20?logo=apachekafka&logoColor=white&style=for-the-badge)
-![https://www.redpanda.com/](https://img.shields.io/badge/Redpanda-white?logo=data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiIGlkPSJMYXllcl8xIiB4bWxuczp4PSJuc19leHRlbmQ7IiB4bWxuczppPSJuc19haTsiIHhtbG5zOmdyYXBoPSJuc19ncmFwaHM7IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB4PSIwcHgiIHk9IjBweCIgdmlld0JveD0iMCAwIDM1LjcgNDIuNyIgc3R5bGU9ImVuYWJsZS1iYWNrZ3JvdW5kOm5ldyAwIDAgMzUuNyA0Mi43OyIgeG1sOnNwYWNlPSJwcmVzZXJ2ZSI+CiA8c3R5bGUgdHlwZT0idGV4dC9jc3MiPgogIC5zdDB7ZmlsbDojRTI0MDFCO30KIDwvc3R5bGU+CiA8bWV0YWRhdGE+CiAgPHNmdyB4bWxucz0ibnNfc2Z3OyI+CiAgIDxzbGljZXM+CiAgIDwvc2xpY2VzPgogICA8c2xpY2VTb3VyY2VCb3VuZHMgYm90dG9tTGVmdE9yaWdpbj0idHJ1ZSIgaGVpZ2h0PSI0Mi43IiB3aWR0aD0iMzUuNyIgeD0iLTkyLjEiIHk9IjgxIj4KICAgPC9zbGljZVNvdXJjZUJvdW5kcz4KICA8L3Nmdz4KIDwvbWV0YWRhdGE+CiA8Zz4KICA8cGF0aCBjbGFzcz0ic3QwIiBkPSJNMjUuNCwyOC4xYy0wLjYtMS4xLTEuMS0yLjEtMS42LTMuM2MxLjctMC44LDMuMy0xLjksNC42LTMuMmMyLTIsMy00LjgsMy04LjRjMC00LjItMS40LTcuNC00LjEtOS43CgkJYy0yLjctMi4zLTYuMi0zLjYtOS44LTMuNUgwdjM5LjloOC41VjI1LjZoMy4ybDIsMGMwLjcsMS44LDIuNCw1LjcsMy4zLDcuOEwyNS40LDI4LjF6IE04LjUsOGg3LjhjMy45LDAsNS45LDEuNiw1LjksNC44CgkJYzAsMy40LTIuMiw1LjEtNi42LDUuMUg4LjVWOHoiPgogIDwvcGF0aD4KICA8cGF0aCBjbGFzcz0ic3QwIiBkPSJNMzQuMiwzNy4xTDMyLDM1LjVsLTkuMiw2bDMuMiwxLjNsNS42LDBsNC4xLTIuOUwzNC4yLDM3LjF6Ij4KICA8L3BhdGg+CiAgPHBhdGggY2xhc3M9InN0MCIgZD0iTTI2LjgsMzAuNGwtOC42LDUuNGwyLjQsMy44bDkuMS01LjhMMjYuOCwzMC40eiI+CiAgPC9wYXRoPgogPC9nPgo8L3N2Zz4=&logoColor=white&style=for-the-badge)
-![https://zeromq.org/](http://img.shields.io/badge/ZeroMQ-red?logo=data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyBpZD0iTGF5ZXJfMSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB2ZXJzaW9uPSIxLjEiIHZpZXdCb3g9IjAgMCAyNCAyNCI+CiAgPCEtLSBHZW5lcmF0b3I6IEFkb2JlIElsbHVzdHJhdG9yIDI5LjUuMSwgU1ZHIEV4cG9ydCBQbHVnLUluIC4gU1ZHIFZlcnNpb246IDIuMS4wIEJ1aWxkIDE0MSkgIC0tPgogIDxkZWZzPgogICAgPHN0eWxlPgogICAgICAuc3QwIHsKICAgICAgICBmaWxsOiAjZmZmOwogICAgICB9CiAgICA8L3N0eWxlPgogIDwvZGVmcz4KICA8cGF0aCBjbGFzcz0ic3QwIiBkPSJNMjIuMSw1LjVsMS45LTEuOUwyMC40LDBsLTEuOSwxLjlDMTYuNi43LDE0LjMsMCwxMiwwLDUuNCwwLDAsNS40LDAsMTJzLjcsNC42LDEuOSw2LjVMMCwyMC40bDMuNiwzLjYsMS45LTEuOWMxLjksMS4zLDQuMiwxLjksNi41LDEuOSw2LjYsMCwxMi01LjQsMTItMTJzLS43LTQuNi0xLjktNi41Wk00LjYsMTJjMC00LjEsMy4zLTcuNCw3LjQtNy40LDEuMSwwLDIuMi4yLDMuMS43TDUuMywxNS4xYy0uNS0xLS43LTIuMS0uNy0zLjFaTTEyLDE5LjRjLTEuMSwwLTIuMi0uMi0zLjEtLjdsOS45LTkuOWMxLjcsMy43LjEsOC4xLTMuNiw5LjktMSwuNS0yLjEuNy0zLjEuN1oiLz4KPC9zdmc+&style=for-the-badge)
-![https://debezium.io/](https://img.shields.io/badge/Debezium-white?logo=data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPCEtLSBHZW5lcmF0b3I6IEFkb2JlIElsbHVzdHJhdG9yIDI0LjAuMSwgU1ZHIEV4cG9ydCBQbHVnLUluIC4gU1ZHIFZlcnNpb246IDYuMDAgQnVpbGQgMCkgIC0tPgo8c3ZnIHZlcnNpb249IjEuMSIgaWQ9IkxheWVyXzEiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgeG1sbnM6eGxpbms9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkveGxpbmsiIHg9IjBweCIgeT0iMHB4IgoJIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiBzdHlsZT0iZW5hYmxlLWJhY2tncm91bmQ6bmV3IDAgMCA2NCA2NDsiIHhtbDpzcGFjZT0icHJlc2VydmUiPgo8c3R5bGUgdHlwZT0idGV4dC9jc3MiPgoJLnN0MHtmaWxsOnVybCgjU1ZHSURfMV8pO30KCS5zdDF7ZmlsbDp1cmwoI1NWR0lEXzJfKTt9Cgkuc3Qye2ZpbGw6dXJsKCNTVkdJRF8zXyk7fQoJLnN0M3tmaWxsOnVybCgjU1ZHSURfNF8pO30KCS5zdDR7ZmlsbDp1cmwoI1NWR0lEXzVfKTt9Cjwvc3R5bGU+CjxnPgoJCgkJPGxpbmVhckdyYWRpZW50IGlkPSJTVkdJRF8xXyIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiIHgxPSI5LjY1MDEiIHkxPSI1NS40NTM3IiB4Mj0iNTUuNzMzIiB5Mj0iOS4zNzA4IiBncmFkaWVudFRyYW5zZm9ybT0ibWF0cml4KDEgMCAwIC0xIDAgNjUuMDk0KSI+CgkJPHN0b3AgIG9mZnNldD0iMCIgc3R5bGU9InN0b3AtY29sb3I6IzkxRDQ0MyIvPgoJCTxzdG9wICBvZmZzZXQ9IjEiIHN0eWxlPSJzdG9wLWNvbG9yOiM0OEJGRTAiLz4KCTwvbGluZWFyR3JhZGllbnQ+Cgk8cGF0aCBjbGFzcz0ic3QwIiBkPSJNNDUuOCw1NS45YzAsNC41LDMuNiw4LjEsOC4xLDguMWgxMFY1NGMwLTQuNS0zLjYtOC4xLTguMS04LjFINTRjLTcuMSwwLTEyLjktNS44LTEyLjktMTIuOVYzMQoJCWMwLTQuNS0zLjYtOC4xLTguMS04LjFIMzFjLTcuMSwwLTEyLjktNS44LTEyLjktMTIuOWwwLDBWOC4xQzE4LjIsMy42LDE0LjUsMCwxMCwwSDB2MTBjMCw0LjUsMy42LDguMSw4LjEsOC4xSDEwCgkJYzcuMSwwLDEyLjksNS44LDEyLjksMTIuOXYxLjljMCw0LjUsMy42LDguMSw4LjEsOC4xSDMzYzcuMSwwLDEyLjksNS44LDEyLjksMTIuOWwwLDBWNTUuOXoiLz4KCQoJCTxsaW5lYXJHcmFkaWVudCBpZD0iU1ZHSURfMl8iIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIiB4MT0iMjEuMTA2NCIgeTE9IjY2LjkxIiB4Mj0iNjcuMTg5MyIgeTI9IjIwLjgyNyIgZ3JhZGllbnRUcmFuc2Zvcm09Im1hdHJpeCgxIDAgMCAtMSAwIDY1LjA5NCkiPgoJCTxzdG9wICBvZmZzZXQ9IjAiIHN0eWxlPSJzdG9wLWNvbG9yOiM5MUQ0NDMiLz4KCQk8c3RvcCAgb2Zmc2V0PSIxIiBzdHlsZT0ic3RvcC1jb2xvcjojNDhCRkUwIi8+Cgk8L2xpbmVhckdyYWRpZW50PgoJPHBhdGggY2xhc3M9InN0MSIgZD0iTTY0LDMxYzAtNC41LTMuNi04LjEtOC4xLTguMUg1NGMtNy4xLDAtMTIuOS01LjgtMTIuOS0xMi45VjguMUM0MSwzLjYsMzcuNCwwLDMyLjksMGgtMTB2MTAuMQoJCWMwLjEsNC40LDMuNyw4LDguMSw4SDMzYzcuMSwwLDEyLjksNS44LDEyLjksMTIuOWwwLDB2MS45YzAsNC41LDMuNiw4LjEsOC4xLDguMUg2NFYzMXoiLz4KCQoJCTxsaW5lYXJHcmFkaWVudCBpZD0iU1ZHSURfM18iIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIiB4MT0iMzIuNTI5IiB5MT0iNzguMzMyNiIgeDI9Ijc4LjYxMTkiIHkyPSIzMi4yNDk3IiBncmFkaWVudFRyYW5zZm9ybT0ibWF0cml4KDEgMCAwIC0xIDAgNjUuMDk0KSI+CgkJPHN0b3AgIG9mZnNldD0iMCIgc3R5bGU9InN0b3AtY29sb3I6IzkxRDQ0MyIvPgoJCTxzdG9wICBvZmZzZXQ9IjEiIHN0eWxlPSJzdG9wLWNvbG9yOiM0OEJGRTAiLz4KCTwvbGluZWFyR3JhZGllbnQ+Cgk8cGF0aCBjbGFzcz0ic3QyIiBkPSJNNjQsOC4xYzAtNC4zLTMuNS03LjktNy44LTguMUg0NS43djEwLjFjMC4xLDQuNCwzLjcsOCw4LjEsOEg2NFY4LjF6Ii8+CgkKCQk8bGluZWFyR3JhZGllbnQgaWQ9IlNWR0lEXzRfIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgeDE9Ii0xLjgxOTMiIHkxPSI0My45ODkyIiB4Mj0iNDQuMjYzNiIgeTI9Ii0yLjA5MzciIGdyYWRpZW50VHJhbnNmb3JtPSJtYXRyaXgoMSAwIDAgLTEgMCA2NS4wOTQpIj4KCQk8c3RvcCAgb2Zmc2V0PSIwIiBzdHlsZT0ic3RvcC1jb2xvcjojOTFENDQzIi8+CgkJPHN0b3AgIG9mZnNldD0iMSIgc3R5bGU9InN0b3AtY29sb3I6IzQ4QkZFMCIvPgoJPC9saW5lYXJHcmFkaWVudD4KCTxwYXRoIGNsYXNzPSJzdDMiIGQ9Ik0wLDMzYzAsNC41LDMuNiw4LjEsOC4xLDguMUgxMGM3LjEsMCwxMi45LDUuOCwxMi45LDEyLjl2MS45YzAsNC41LDMuNiw4LjEsOC4xLDguMWgxMFY1My45CgkJYy0wLjEtNC40LTMuNy04LTguMS04SDMxYy03LjEsMC0xMi45LTUuOC0xMi45LTEyLjlsMCwwdi0xLjljMC00LjUtMy42LTguMS04LjEtOC4xSDBWMzN6Ii8+CgkKCQk8bGluZWFyR3JhZGllbnQgaWQ9IlNWR0lEXzVfIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgeDE9Ii0xMy4yNDA3IiB5MT0iMzIuNTY3OCIgeDI9IjMyLjg0MjIiIHkyPSItMTMuNTE1MiIgZ3JhZGllbnRUcmFuc2Zvcm09Im1hdHJpeCgxIDAgMCAtMSAwIDY1LjA5NCkiPgoJCTxzdG9wICBvZmZzZXQ9IjAiIHN0eWxlPSJzdG9wLWNvbG9yOiM5MUQ0NDMiLz4KCQk8c3RvcCAgb2Zmc2V0PSIxIiBzdHlsZT0ic3RvcC1jb2xvcjojNDhCRkUwIi8+Cgk8L2xpbmVhckdyYWRpZW50PgoJPHBhdGggY2xhc3M9InN0NCIgZD0iTTAsNTUuOWMwLDQuMywzLjUsNy45LDcuOCw4LjFoMTAuNVY1My45Yy0wLjEtNC40LTMuNy04LTguMS04SDBWNTUuOXoiLz4KPC9nPgo8L3N2Zz4K&logoColor=white&style=for-the-badge)
-![https://www.pulumi.com/](https://img.shields.io/badge/Pulumi-8A3391?logo=pulumi&logoColor=white&style=for-the-badge)
-![https://developer.hashicorp.com/terraform](https://img.shields.io/badge/Terraform-844FBA?logo=terraform&logoColor=white&style=for-the-badge)
-![https://opentofu.org/](https://img.shields.io/badge/OpenTofu-FFDA18?logo=opentofu&logoColor=black&style=for-the-badge)
-![https://kubernetes.io/](https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white&style=for-the-badge)
-![https://www.docker.com/](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white&style=for-the-badge)
-![https://aws.amazon.com/](https://img.shields.io/badge/AWS-white?logo=data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KCjwhRE9DVFlQRSBzdmcgUFVCTElDICItLy9XM0MvL0RURCBTVkcgMS4xLy9FTiIgImh0dHA6Ly93d3cudzMub3JnL0dyYXBoaWNzL1NWRy8xLjEvRFREL3N2ZzExLmR0ZCI+CjwhLS0gVXBsb2FkZWQgdG86IFNWRyBSZXBvLCB3d3cuc3ZncmVwby5jb20sIEdlbmVyYXRvcjogU1ZHIFJlcG8gTWl4ZXIgVG9vbHMgLS0+Cjxzdmcgd2lkdGg9IjgwMHB4IiBoZWlnaHQ9IjgwMHB4IiB2aWV3Qm94PSIwIC0xIDM0IDM0IiB2ZXJzaW9uPSIxLjEiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgeG1sbnM6eGxpbms9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkveGxpbmsiPgo8cGF0aCBmaWxsPSIjNDQ0NDQ0IiBkPSJNMTAuODcxIDI4LjYyNWwtMy4yMi0xLjE1NXYtNC43MmwzLjIyIDEuMDk3eiI+PC9wYXRoPgo8cGF0aCBmaWxsPSIjNDQ0NDQ0IiBkPSJNMTEuNDYxIDI4LjYyNWwzLjIyLTEuMTU1di00LjcybC0zLjIyIDEuMDk3eiI+PC9wYXRoPgo8cGF0aCBmaWxsPSIjNDQ0NDQ0IiBkPSJNNy45ODEgMjIuMzk2bDMuMjU5LTAuOTE3IDMuMDIyIDAuOTc0LTMuMDIyIDEuMDI2eiI+PC9wYXRoPgo8cGF0aCBmaWxsPSIjNDQ0NDQ0IiBkPSJNNy4wMzcgMjIuMDMxbC0zLjIyLTEuMTU1di00LjcybDMuMjIgMS4wOTd6Ij48L3BhdGg+CjxwYXRoIGZpbGw9IiM0NDQ0NDQiIGQ9Ik03LjYyOCAyMi4wMzFsMy4yMi0xLjE1NXYtNC43MmwtMy4yMiAxLjA5N3oiPjwvcGF0aD4KPHBhdGggZmlsbD0iIzQ0NDQ0NCIgZD0iTTQuMTQ4IDE1LjgwMmwzLjI1OS0wLjkxNyAzLjAyMiAwLjk3NS0zLjAyMiAxLjAyNnoiPjwvcGF0aD4KPHBhdGggZmlsbD0iIzQ0NDQ0NCIgZD0iTTE0LjU1MSAyMi4wMzFsLTMuMjIxLTEuMTU1di00LjcybDMuMjIxIDEuMDk3eiI+PC9wYXRoPgo8cGF0aCBmaWxsPSIjNDQ0NDQ0IiBkPSJNMTUuMTQyIDIyLjAzMWwzLjIyLTEuMTU1di00LjcybC0zLjIyIDEuMDk3eiI+PC9wYXRoPgo8cGF0aCBmaWxsPSIjNDQ0NDQ0IiBkPSJNMTEuNjYyIDE1LjgwMmwzLjI1OS0wLjkxNyAzLjAyMiAwLjk3NS0zLjAyMiAxLjAyNnoiPjwvcGF0aD4KPHBhdGggZmlsbD0iIzQ0NDQ0NCIgZD0iTTE4LjM4NSAxNS40MzZsLTMuMjItMS4xNTV2LTQuNzJsMy4yMiAxLjA5N3oiPjwvcGF0aD4KPHBhdGggZmlsbD0iIzQ0NDQ0NCIgZD0iTTE4Ljk3NiAxNS40MzZsMy4yMi0xLjE1NXYtNC43MmwtMy4yMiAxLjA5N3oiPjwvcGF0aD4KPHBhdGggZmlsbD0iIzQ0NDQ0NCIgZD0iTTE1LjQ5NiA5LjIwOGwzLjI1OS0wLjkxNyAzLjAyMiAwLjk3NC0zLjAyMiAxLjAyNnoiPjwvcGF0aD4KPHBhdGggZmlsbD0iIzQ0NDQ0NCIgZD0iTTI1Ljg5OSAxNS40MzZsLTMuMjItMS4xNTV2LTQuNzJsMy4yMiAxLjA5N3oiPjwvcGF0aD4KPHBhdGggZmlsbD0iIzQ0NDQ0NCIgZD0iTTI2LjQ5IDE1LjQzNmwzLjIyMS0xLjE1NXYtNC43MmwtMy4yMjEgMS4wOTd6Ij48L3BhdGg+CjxwYXRoIGZpbGw9IiM0NDQ0NDQiIGQ9Ik0yMy4wMTAgOS4yMDhsMy4yNTktMC45MTcgMy4wMjIgMC45NzQtMy4wMjIgMS4wMjZ6Ij48L3BhdGg+Cjwvc3ZnPg==&logoColor=white&style=for-the-badge)
-![https://console.cloud.google.com](https://img.shields.io/badge/GCP-white?logo=data:image/svg+xml;base64,PHN2ZyBoZWlnaHQ9IjIwNiIgcHJlc2VydmVBc3BlY3RSYXRpbz0ieE1pZFlNaWQiIHZpZXdCb3g9IjAgMCAyNTYgMjA2IiB3aWR0aD0iMjU2IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxwYXRoIGQ9Im0xNzAuMjUxNyA1Ni44MTg2IDIyLjI1My0yMi4yNTMgMS40ODMtOS4zN2MtNDAuNTUxLTM2Ljg3My0xMDUuMDEyLTMyLjY5Mi0xNDEuNTY3IDguNzI0LTEwLjE1NCAxMS41MDMtMTcuNjg3IDI1Ljg0NC0yMS43MDQgNDAuNjUzbDcuOTctMS4xMjMgNDQuNTA1LTcuMzM5IDMuNDM2LTMuNTE0YzE5Ljc5Ny0yMS43NDIgNTMuMjctMjQuNjY3IDc2LjEyOC02LjE2OHoiIGZpbGw9IiNlYTQzMzUiLz48cGF0aCBkPSJtMjI0LjIwNDggNzMuOTE4MmMtNS4xMTUtMTguODM2LTE1LjYxNi0zNS43NjktMzAuMjE3LTQ4LjcyMmwtMzEuMjMyIDMxLjIzMmMxMy4xODggMTAuNzc2IDIwLjcwMSAyNy4wMSAyMC4zNzkgNDQuMDM3djUuNTQ0YzE1LjM1MSAwIDI3Ljc5NyAxMi40NDUgMjcuNzk3IDI3Ljc5NiAwIDE1LjM1Mi0xMi40NDYgMjcuNDg1LTI3Ljc5NyAyNy40ODVoLTU1LjY3MWwtNS40NjYgNS45MzR2MzMuMzRsNS40NjYgNS4yMzFoNTUuNjcxYzM5LjkzLjMxMSA3Mi41NTItMzEuNDk0IDcyLjg2My03MS40MjQuMTg4LTI0LjIwMy0xMS43NDUtNDYuODkzLTMxLjc5My02MC40NTMiIGZpbGw9IiM0Mjg1ZjQiLz48cGF0aCBkPSJtNzEuODcwNCAyMDUuNzk1N2g1NS41OTN2LTQ0LjUwNmgtNTUuNTkzYy0zLjk2MS0uMDAxLTcuNzk3LS44NTItMTEuMzk5LTIuNDk4bC03Ljg4NyAyLjQyLTIyLjQwOSAyMi4yNTMtMS45NTIgNy41NzRjMTIuNTY3IDkuNDg5IDI3LjkgMTQuODI1IDQzLjY0NyAxNC43NTciIGZpbGw9IiMzNGE4NTMiLz48cGF0aCBkPSJtNzEuODcwNCA2MS40MjU1Yy0zOS45MzEuMjM4LTcyLjEwNyAzMi44MDItNzEuODY5IDcyLjczMi4xMzMgMjIuMjk4IDEwLjU0NyA0My4yODggMjguMjIyIDU2Ljg4MWwzMi4yNDgtMzIuMjQ3Yy0xMy45OTEtNi4zMjEtMjAuMjA4LTIyLjc4Ni0xMy44ODctMzYuNzc2IDYuMzItMTMuOTkgMjIuNzg2LTIwLjIwNyAzNi43NzUtMTMuODg3IDYuMTY1IDIuNzg1IDExLjEwMiA3LjcyMyAxMy44ODcgMTMuODg3bDMyLjI0OC0zMi4yNDdjLTEzLjcyMS0xNy45MzctMzUuMDQxLTI4LjQyNC01Ny42MjQtMjguMzQzIiBmaWxsPSIjZmJiYzA1Ii8+PC9zdmc+&style=for-the-badge)
-![https://www.cloudflare.com/](https://img.shields.io/badge/Cloudflare-F38020?logo=cloudflare&logoColor=white&style=for-the-badge)
-![https://openai.com/](https://img.shields.io/badge/OpenAI-412991?logo=openai&logoColor=white&style=for-the-badge)
-![https://claude.ai](https://img.shields.io/badge/Claude-D97757?logo=data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyBpZD0iTGF5ZXJfMSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB2ZXJzaW9uPSIxLjEiIHZpZXdCb3g9IjAgMCAyNCAyNCI+CiAgPCEtLSBHZW5lcmF0b3I6IEFkb2JlIElsbHVzdHJhdG9yIDI5LjUuMSwgU1ZHIEV4cG9ydCBQbHVnLUluIC4gU1ZHIFZlcnNpb246IDIuMS4wIEJ1aWxkIDE0MSkgIC0tPgogIDxkZWZzPgogICAgPHN0eWxlPgogICAgICAuc3QwIHsKICAgICAgICBmaWxsOiAjZmZmOwogICAgICB9CiAgICA8L3N0eWxlPgogIDwvZGVmcz4KICA8cGF0aCBjbGFzcz0ic3QwIiBkPSJNNC43LDE2bDQuNy0yLjZ2LS4yYzAsMCwwLS4xLDAtLjFoLTFzLTIuNy0uMS0yLjctLjFoLTIuM2MwLDAtMi4zLS4yLTIuMy0uMmgtLjZjMC0uMS0uNS0uOC0uNS0uOHYtLjRjMCwwLC41LS4zLjUtLjNoLjdjMCwwLDEuNS4yLDEuNS4ybDIuMy4yaDEuN2MwLDAsMi40LjQsMi40LjRoLjR2LS4yYzAsMCwwLDAsMCwwaC0uMWMwLDAtMi40LTEuNy0yLjQtMS43bC0yLjUtMS43LTEuMy0xLS43LS41LS40LS41LS4yLTEsLjctLjdoLjljMCwwLC4yLjEuMi4xbC45LjcsMS45LDEuNSwyLjUsMS44LjQuM2guMWMwLS4xLDAtLjIsMC0uMmwtLjItLjMtMS40LTIuNC0xLjQtMi41LS42LTEtLjItLjZjMC0uMy0uMS0uNS0uMS0uN2wuNy0xaC40YzAtLjEsMSwwLDEsMGwuNC40LjYsMS40LDEsMi4yLDEuNiwzLC41LjkuMi44di4zaC4yYzAtLjEuMS0xLjkuMS0xLjlsLjItMi4xLjItMi43di0uOGMwLDAsLjUtLjkuNS0uOWwuNy0uNS42LjMuNS43di40YzAsMC0uNCwxLjktLjQsMS45bC0uNiwyLjktLjQsMS45aC4ybC4yLS4yLDEtMS4zLDEuNy0yLjEuNy0uOC45LS45LjUtLjRoMWwuOCwxLjEtLjMsMS4yLTEuMSwxLjMtLjksMS4xLTEuMywxLjctLjgsMS40aDBjMCwuMS4yLDAsLjIsMGwyLjktLjYsMS41LS4zLDEuOC0uMy44LjR2LjRjMCwwLS4yLjgtLjIuOGwtMiwuNS0yLjMuNS0zLjQuOGgwczAsMCwwLDBoMS41YzAsLjEuNy4yLjcuMmgxLjZsMywuMi44LjUuNS42di41YzAsMC0xLjMuNi0xLjMuNmwtMS42LS40LTMuOC0uOS0xLjMtLjNoLS4yYzAsLjEsMS4xLDEuMiwxLjEsMS4ybDIsMS44LDIuNSwyLjN2LjZjLjEsMC0uMi41LS4yLjVoLS4zcy0yLjItMS43LTIuMi0xLjdsLS45LS43LTEuOS0xLjZoLS4xdi4ybC40LjYsMi4zLDMuNXYxLjFjLjEsMCwwLC40LDAsLjRsLS42LjJoLS43YzAtLjEtMS40LTItMS40LTJsLTEuNC0yLjItMS4xLTEuOWgtLjFjMCwwLS43LDcuMy0uNyw3LjNsLS4zLjQtLjcuMy0uNi0uNS0uMy0uNy4zLTEuNS40LTEuOS4zLTEuNS4zLTEuOS4yLS42aDBzLS4xLDAtLjEsMGwtMS40LDItMi4yLDIuOS0xLjcsMS44LS40LjItLjctLjR2LS43YzAsMCwuNS0uNi41LS42bDIuNC0zLDEuNC0xLjkuOS0xLjF2LS4yaDBsLTYuMyw0LjFoLTEuMWMwLC4xLS41LS4zLS41LS4zdi0uN2MwLDAsLjMtLjIuMy0uMmwxLjktMS4zaDBaIi8+Cjwvc3ZnPg==&style=for-the-badge)
-![https://www.perplexity.ai/](https://img.shields.io/badge/Perplexity-black?logo=perplexity&logoColor=1FB8CD&style=for-the-badge)
-![https://huggingface.co/](https://img.shields.io/badge/Hugging_Face-FFD21E?logo=huggingface&logoColor=black&style=for-the-badge)
-![https://www.langchain.com/](https://img.shields.io/badge/LangChain-white?logo=data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyBpZD0iTGF5ZXJfMSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB2ZXJzaW9uPSIxLjEiIHZpZXdCb3g9IjAgMCAxOTQuMyAxMDAiPgogIDwhLS0gR2VuZXJhdG9yOiBBZG9iZSBJbGx1c3RyYXRvciAyOS42LjEsIFNWRyBFeHBvcnQgUGx1Zy1JbiAuIFNWRyBWZXJzaW9uOiAyLjEuMSBCdWlsZCA5KSAgLS0+CiAgPHBhdGggZD0iTTE2OS4yLDUuNmMtNi43LDAtMTMsMi42LTE3LjgsNy4zbC0xMC45LDEwLjhjLTIuNSwyLjUtNC41LDUuNS01LjcsOC44di4yYzAsMC0uMywwLS4zLDAtMy45LDEuMi03LjQsMy4zLTEwLjMsNi4ybC0xMC45LDEwLjhjLTkuOCw5LjgtOS44LDI1LjYsMCwzNS40LDQuNyw0LjcsMTEsNy4zLDE3LjgsNy4zczEzLTIuNiwxNy44LTcuM2wxMC45LTEwLjhjMi41LTIuNSw0LjQtNS41LDUuNy04Ljh2LS4yYzAsMCwuMywwLC4zLDAsMy45LTEuMiw3LjUtMy4zLDEwLjQtNi4ybDEwLjktMTAuOGgwYzQuNy00LjcsNy4zLTExLDcuMy0xNy43cy0yLjYtMTMtNy4zLTE3LjdjLTQuNy00LjctMTEtNy4zLTE3LjgtNy4zWk0xNzkuMyw0MC43bC0xMC45LDEwLjhjLS4zLjMtLjcuNy0xLjEsMWwtLjYuNHYtLjdjLTEtNS0zLjQtOS42LTcuMS0xMy4yLTIuNy0yLjctNi00LjctOS42LTYtMi4zLDIuMy0zLjUsNS4yLTMuNSw4LjNzMCwxLjMuMiwxLjljMiwuNywzLjgsMS44LDUuMywzLjMsNS42LDUuNiw1LjYsMTQuNiwwLDIwLjJsLTEwLjksMTAuOGMtMi44LDIuOC02LjQsNC4yLTEwLjEsNC4ycy03LjMtMS40LTEwLjEtNC4yYy01LjYtNS42LTUuNi0xNC42LDAtMjAuMmwxMC45LTEwLjhjLjMtLjMuNy0uNywxLjEtMWwuNi0uNHYuN2MxLDUsMy40LDkuNiw3LjEsMTMuMiwyLjcsMi43LDUuOCw0LjUsOS40LDUuOGwuNy0uN2MyLTIsMy4xLTQuNywzLjEtNy42czAtMS4zLS4yLTEuOWMtMi4xLS43LTMuOC0xLjctNS40LTMuMi0yLjMtMi4zLTMuNy01LjEtNC4xLTguMywwLS4yLDAtLjUsMC0uNy0uMy00LjIsMS4yLTguMiw0LjEtMTEuMWwxMC45LTEwLjhjMi43LTIuNyw2LjMtNC4yLDEwLjEtNC4yaDBjMy44LDAsNy40LDEuNSwxMC4xLDQuMiw1LjYsNS42LDUuNiwxNC42LDAsMjAuMloiLz4KICA8cGF0aCBkPSJNODkuMyw4Ni43YzEuMi0xLjQtNC4yLTUuMy01LjMtNi44LTIuMi0yLjQtMi4yLTUuOS0zLjctOC43LTMuNy04LjUtNy45LTE2LjktMTMuOC0yNC4xLTYuMi03LjgtMTMuOS0xNC4zLTIwLjctMjEuNy01LTUuMS02LjQtMTIuNS0xMC44LTE4QzI5LTEuNSw5LjctMy45LDYuOSw4LjhjMCwuNC0uMS42LS41LjktMS42LDEuMS0zLDIuNC00LjEsNC0yLjksNC0zLjMsMTAuNy4zLDE0LjMuMS0xLjkuMi0zLjcsMS43LTUsMi44LDIuNCw2LjksMy4yLDEwLjEsMS40LDcuMSwxMC4xLDUuMywyNCwxMC45LDM0LjksMS42LDIuNiwzLjEsNS4yLDUuMSw3LjQsMS42LDIuNSw3LjIsNS41LDcuNSw3LjgsMCw0LS40LDguMywyLjIsMTEuNywxLjIsMi41LTEuOCw1LTQuMiw0LjctMy4yLjQtNy0yLjEtOS44LS41LTEsMS4xLTIuOS0uMS0zLjcsMS40LS4zLjgtMS45LDEuOC0uOSwyLjYsMS4xLS44LDItMS42LDMuNC0xLjItLjIsMS4yLjcsMS4zLDEuNCwxLjYsMCwuOC0uNSwxLjYuMSwyLjIuNy0uNywxLjEtMS43LDIuMi0yLDMuNyw0LjksNy40LTUsMTUuNC0uNS0xLjYsMC0zLjEuMS00LjIsMS41LS4zLjMtLjUuNywwLDEsNC4zLTIuOCw0LjMuOSw3LjEtLjIsMi4yLTEuMSw0LjMtMi41LDYuOC0yLjEtMi41LjctMi42LDIuNy00LDQuNC0uMi4zLS40LjUsMCwxLDUuMi0uNCw1LjYtMi4xLDkuOC00LjIsMy4xLTEuOSw2LjIsMi43LDguOSwwLC42LS42LDEuNC0uNCwyLjEtLjQtLjktNS0xMS4zLjktMTEuMS01LjgsMy4zLTIuMiwyLjYtNi42LDIuOC0xMC4xLDMuOCwyLjEsOC4xLDMuMywxMS44LDUuNCwxLjksMyw0LjksNy4xLDguOCw2LjguMS0uMy4yLS42LjMtLjksMS4yLjIsMi43LDEsMy40LS41LDEuOCwxLjksNC40LDEuOCw2LjgsMS4zaDBjMS43LTEuNC0zLjMtMy40LTMuOS00LjlaTTQ5LjIsOTIuOWMtLjYtMS40LTEuNC0yLjgtMy4xLTItMS43LjctMy42LS4xLTMuMi0yLjMsNC44LS4yLDUuMS02LjUsNi4xLTEwLjJoMGMxLjcsNCwyLjksOC4yLDYuOCwxMC41LS4xLDMuMS00LDQuNC02LjYsNFoiLz4KPC9zdmc+&style=for-the-badge)
-![https://www.langchain.com/langgraph](https://img.shields.io/badge/LangGraph-black?logo=langgraph&style=for-the-badge&logoColor=yellow)
-![https://www.llamaindex.ai/](https://img.shields.io/badge/LlamaIndex-white?logo=data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyBpZD0iTGF5ZXJfMSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB4bWxuczp4bGluaz0iaHR0cDovL3d3dy53My5vcmcvMTk5OS94bGluayIgdmVyc2lvbj0iMS4xIiB2aWV3Qm94PSIwIDAgODAuMSA4MCI+CiAgPCEtLSBHZW5lcmF0b3I6IEFkb2JlIElsbHVzdHJhdG9yIDI5LjUuMSwgU1ZHIEV4cG9ydCBQbHVnLUluIC4gU1ZHIFZlcnNpb246IDIuMS4wIEJ1aWxkIDE0MSkgIC0tPgogIDxkZWZzPgogICAgPHN0eWxlPgogICAgICAuc3QwIHsKICAgICAgICBmaWxsOiAjMDEwMTAxOwogICAgICB9CgogICAgICAuc3QxIHsKICAgICAgICBmaWxsOiB1cmwoI2xpbmVhci1ncmFkaWVudCk7CiAgICAgIH0KICAgIDwvc3R5bGU+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImxpbmVhci1ncmFkaWVudCIgeDE9IjEyLjgiIHkxPSI1Ny41IiB4Mj0iNjMuNiIgeTI9IjE1IiBncmFkaWVudFRyYW5zZm9ybT0idHJhbnNsYXRlKDAgODIuOSkgc2NhbGUoMSAtMSkiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjZjZkY2Q4Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iLjMiIHN0b3AtY29sb3I9IiNlOWE4Y2MiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIuNiIgc3RvcC1jb2xvcj0iIzY2Y2NlNyIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNhZThlYzIiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxwYXRoIGNsYXNzPSJzdDAiIGQ9Ik0wLDE2QzAsNy4yLDcuMiwwLDE2LDBoNDhjOC44LDAsMTYsNy4yLDE2LDE2djQ4YzAsOC44LTcuMiwxNi0xNiwxNkgxNmMtOC44LDAtMTYtNy4yLTE2LTE2VjE2WiIvPgogIDxwYXRoIGNsYXNzPSJzdDEiIGQ9Ik01MC4zLDUyLjZjLTUuMiwyLjMtMTAuNywxLjMtMTIuOS42LDAsLjUsMCwyLjEtLjEsNC40LDAsMi4zLS44LDMuNy0xLjIsNC4xLDAsMS40LDAsNC41LS4xLDUuNi0uMiwxLS45LDEuOS0xLjIsMi4zaC0zLjJjLjMtMS40LDEuNC0yLjMsMS45LTIuNi4zLTIuOS0uMy01LjUtLjYtNi40LS4zLDEuMS0xLjEsMy43LTEuNiw1LjEtLjYsMS40LTEuNCwyLjctMS44LDMuMmgtMi4zYy0uMS0xLjQuNy0xLjksMS4yLTEuOS4yLS40LjgtMS44LDEuMi0zLjguNC0yLS4yLTUuNy0uNS03LjN2LTUuMWMtMy43LTItNS4yLTQtNi4xLTYuMy0uNy0xLjgtLjUtNC41LS40LTUuNy0uMi0uNC0uOS0xLjUtMS4yLTMuMS0uNC0yLjEtLjItMy43LDAtNC41LS4yLS4yLS43LTEuNC0uNy00LjRzLjktNC41LDEuMy00Ljl2LTEuM2MtMS42LS4xLTMuMy0uOC00LjItMS44LS45LS45LS4yLTIuNC40LTIuOC42LS41LDEuMi0uMSwyLS40LjgtLjIsMS41LS41LDEuOS0xLjIuMy0uNi0uMy0yLjktLjYtNCwxLjQuMiwyLjMsMS40LDIuNiwydi0yYzEuOC44LDQuOSwyLjgsNiw3LjIuOCwzLjUsMS40LDEwLjksMS42LDE0LjEsNC41LDAsMTAuMi0uNiwxNS4zLjUsNC43LDEsNi44LDMuMSw5LjMsMy4xczMuOS0xLjQsNS42LS4yYzEuOCwxLjIsMi43LDQuNSwyLjUsNy0uMiwyLTEuNywyLjYtMi41LDIuNy0uOSwzLjEsMCw2LjEuNiw3LjJ2NC41Yy4zLjQuOCwxLjYuOCwzLjNzLS41LDIuOC0uOCwzLjJjLjUsMi43LS4yLDUuNC0uNiw2LjRoLTMuMmMuNC0uOSwxLTEuMiwxLjMtMS4yLjYtMi45LjItNS42LS4xLTYuNi0xLjgtMS0yLjktMi45LTMuMy0zLjcsMCwuNywwLDIuNS0uOCw0LjYtLjcsMi4xLTEuOSwzLjMtMi4zLDMuN3YyLjVoLTMuMmMwLTEuNS45LTEuOCwxLjMtMS44LjUtMSwxLjktMi41LDEuOS01LjVzLTEuOC0zLjctMy01LjljLS42LTEuMS0uMy0yLjQtLjEtM1oiLz4KPC9zdmc+&style=for-the-badge)
-![https://ollama.com/](https://img.shields.io/badge/Ollama-black?logo=ollama&logoColor=white&style=for-the-badge)
-![https://scipy.org/](https://img.shields.io/badge/SciPy-8CAAE6?logo=scipy&logoColor=white&style=for-the-badge)
-![https://scikit-learn.org](https://img.shields.io/badge/scikit--learn-%23F7931E?logo=scikitlearn&logoColor=white&style=for-the-badge)
-![https://keras.io/](https://img.shields.io/badge/Keras-D00000?logo=keras&logoColor=white&style=for-the-badge)
-![https://www.tensorflow.org/](https://img.shields.io/badge/TensorFlow-white?logo=tensorflow&style=for-the-badge)
-![https://pytorch.org/](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white&style=for-the-badge)
+**Links:** [willgarrett.io](https://willgarrett.io) · [GitHub](https://github.com/will-garrett) · [Will Save the Podcast](https://www.willsavethepodcast.com)
 
-## Portfolio
-Coming soon...
+---
 
-But in the meantime checkout these:
+## Featured Projects
 
-- [Will Save the Transcriber](https://github.com/will-save/will-save-the-transcriber) - Episode transcription scraper for [Will Save the Podcast](https://www.willsavethepodcast.com)
-- [Will Save the RAG](https://github.com/will-save/will-save-the-rag) - A Retrieval Augmented Generation for Will Save the Podcast built from transcripts
-- [Missile Defense Network Simulator](https://github.com/will-garrett/missile-defense-sim) - A NATS distrubted simulator for Missile Attacks and Defensive Counter Battery (like iron-dome)
-- [Redis Streams (proof of concept)](https://github.com/will-garrett/redis-streams-poc) - Python based producer and consumer using Redis streams integrated with grafana and jaeger ui using open telemetry
+### AI, Agents & Formal Verification
+
+| Project | Stack | Description |
+| --- | --- | --- |
+| **[awesome-ai](https://github.com/will-garrett/awesome-ai)** | Python | Curated, automatically validated directory of 527+ AI engineering tools across 16 categories (local models, MCPs, coding agents, harness engineering, ontologies, evals, and more). |
+| **[proof-carrying-ontology-rag](https://github.com/will-garrett/proof-carrying-ontology-rag)** | Python | Proof-carrying ontology RAG workbench combining LinkML/SHACL validation, Open Ontologies, OntoGPT, Lean 4 derivation certificates, and Arize Phoenix tracing. |
+| **[debugpy-mcp](https://github.com/will-garrett/debugpy-mcp)** | Python | Model Context Protocol (MCP) server for `debugpy`, giving AI agents interactive Python debugging. |
+| **[graia-erp](https://github.com/will-garrett/graia-erp)** | Python | Agentic ERP solution set in the world of Warhammer 40k. |
+| **[Will Save the RAG](https://github.com/will-save/will-save-the-rag)** | Python | Retrieval Augmented Generation built from [Will Save the Podcast](https://www.willsavethepodcast.com) transcripts. |
+| **[Will Save the Transcriber](https://github.com/will-save/will-save-the-transcriber)** | Python | Episode transcription scraper for Will Save the Podcast. |
+
+### Distributed Systems & Open-Source Apps
+
+| Project | Stack | Description |
+| --- | --- | --- |
+| **[open-fsm](https://github.com/will-garrett/open-fsm)** | TypeScript · ★4 | Open-source Field Service Management platform. |
+| **[missile-defense-sim](https://github.com/will-garrett/missile-defense-sim)** | Python | Distributed missile attack and defensive counter-battery simulator (Iron Dome-style) built on NATS. |
+| **[otel-distrubuted](https://github.com/will-garrett/otel-distrubuted)** | Python | Distributed messaging service using NATS and ZeroMQ with OpenTelemetry, Prometheus, and Grafana observability. |
+| **[redis-streams-poc](https://github.com/will-garrett/redis-streams-poc)** | Python | Python producer/consumer built on Redis Streams with OpenTelemetry, Grafana, and Jaeger UI. |
+
+### Tools & Experiments
+
+| Project | Stack | Description |
+| --- | --- | --- |
+| **[geo-tui](https://github.com/will-garrett/geo-tui)** | Python | Terminal UI globe using Braille dot rendering. |
+| **[panda-pigment](https://github.com/will-garrett/panda-pigment)** | Python | Styling library for Pandas DataFrames in Jupyter notebooks. |
+| **[gmeet-standup-extension](https://github.com/will-garrett/gmeet-standup-extension)** | JavaScript | Google Meet Chrome extension for running randomized standups. |
+| **[date-fortune](https://github.com/will-garrett/date-fortune)** | Shell | LLM fortune generator for the calendar year. |
+
+---
+
+## Tech Stack
+
+### Languages & Frameworks
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![Odin](https://img.shields.io/badge/Odin-3882D6?style=flat-square)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![Ruby on Rails](https://img.shields.io/badge/Ruby_on_Rails-CC0000?style=flat-square&logo=rubyonrails&logoColor=white)
+
+### AI & ML
+
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square)
+![LlamaIndex](https://img.shields.io/badge/LlamaIndex-8B5CF6?style=flat-square)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white)
+
+### Data & Messaging
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Neo4j](https://img.shields.io/badge/Neo4j-4581C3?style=flat-square&logo=neo4j&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white)
+![NATS](https://img.shields.io/badge/NATS-27AAE1?style=flat-square&logo=natsdotio&logoColor=white)
+![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
+![Redpanda](https://img.shields.io/badge/Redpanda-E24B1B?style=flat-square)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
+![ZeroMQ](https://img.shields.io/badge/ZeroMQ-DF0000?style=flat-square)
+![Debezium](https://img.shields.io/badge/Debezium-43B02A?style=flat-square)
+
+### Cloud & Infra
+
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white)
+![OpenTofu](https://img.shields.io/badge/OpenTofu-FFDA18?style=flat-square&logo=opentofu&logoColor=black)
+![Pulumi](https://img.shields.io/badge/Pulumi-8A3391?style=flat-square&logo=pulumi&logoColor=white)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+---
+
+<p align="center">
+  <sub>Building systems that scale — and agents that can reason about them.</sub>
+</p>
