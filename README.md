@@ -35,6 +35,10 @@ Links: [willgarrett.io](https://willgarrett.io) · [GitHub](https://github.com/w
 | **[proof-carrying-ontology-rag](https://github.com/will-garrett/proof-carrying-ontology-rag)** | Python | Proof-carrying ontology RAG workbench with LinkML/SHACL validation, Open Ontologies, OntoGPT, Lean 4 derivation certificates, and Arize Phoenix tracing. |
 | **[debugpy-mcp](https://github.com/will-garrett/debugpy-mcp)** | Python | Model Context Protocol server for `debugpy`. Agents use it for interactive Python debugging. |
 | **[agentic-video-clipper](https://github.com/will-garrett/agentic-video-clipper)** | Python | Fully local agentic video and voice clipper. Uses Ollama, VoiceStudio, Orkas VideoStudio, and FFmpeg MCP to generate offline 9:16 highlights. |
+| **[hookline](https://github.com/will-garrett/hookline)** | Python · TypeScript | Full-stack YouTube growth and social research studio pairing Agent Reach, faster-whisper, Marketing Skills, and Quivr for hook teardowns, cited audience demand briefs, and continuous niche monitoring. |
+| **[durable-research-agent](https://github.com/will-garrett/durable-research-agent)** | Python | Crash-proof deep research agent pairing Restate durable execution, SearXNG, Crawl4AI, and AG-UI for resumable, human-in-the-loop cited dossiers. |
+| **[prompt-to-cad](https://github.com/will-garrett/prompt-to-cad)** | Python | Agentic prompt-to-CAD pipeline using Rust-native Sculta, MCP, and Qwen3-VL visual self-correction. |
+| **[token-diet-review-harness](https://github.com/will-garrett/token-diet-review-harness)** | Python | Benchmarked codebase bug-localization harness pairing Code Review Graph and Headroom context compression with Promptfoo evals and Langfuse tracing. |
 | **[graia-erp](https://github.com/will-garrett/graia-erp)** | Python | Agentic ERP set in the Warhammer 40k universe. |
 | **[Will Save the RAG](https://github.com/will-save/will-save-the-rag)** | Python | Retrieval Augmented Generation built from [Will Save the Podcast](https://www.willsavethepodcast.com) transcripts. |
 | **[Will Save the Transcriber](https://github.com/will-save/will-save-the-transcriber)** | Python | Episode transcription scraper for Will Save the Podcast. |
@@ -103,6 +107,11 @@ Links: [willgarrett.io](https://willgarrett.io) · [GitHub](https://github.com/w
 ![LinkML](https://img.shields.io/badge/LinkML-2B6CB0?style=flat-square)
 ![Arize Phoenix](https://img.shields.io/badge/Arize%20Phoenix-7C3AED?style=flat-square)
 ![OpenLIT](https://img.shields.io/badge/OpenLIT-0F766E?style=flat-square)
+![Restate](https://img.shields.io/badge/Restate-5B4EE5?style=flat-square)
+![AG-UI](https://img.shields.io/badge/AG--UI-0EA5E9?style=flat-square)
+![SearXNG](https://img.shields.io/badge/SearXNG-3050FF?style=flat-square&logo=searxng&logoColor=white)
+![Crawl4AI](https://img.shields.io/badge/Crawl4AI-EA580C?style=flat-square)
+![Promptfoo](https://img.shields.io/badge/Promptfoo-7C3AED?style=flat-square)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
@@ -111,6 +120,7 @@ Links: [willgarrett.io](https://willgarrett.io) · [GitHub](https://github.com/w
 ### Data & Messaging
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![Neo4j](https://img.shields.io/badge/Neo4j-4581C3?style=flat-square&logo=neo4j&logoColor=white)
@@ -137,6 +147,9 @@ Links: [willgarrett.io](https://willgarrett.io) · [GitHub](https://github.com/w
 ![Vitest](https://img.shields.io/badge/Vitest-00FF74?style=flat-square&logo=vitest&logoColor=black)
 ![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white)
 ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+![Langfuse](https://img.shields.io/badge/Langfuse-0D9488?style=flat-square)
+![Ruff](https://img.shields.io/badge/Ruff-D7FF64?style=flat-square&logo=ruff&logoColor=black)
+![Alembic](https://img.shields.io/badge/Alembic-3485FE?style=flat-square)
 ![Turborepo](https://img.shields.io/badge/Turborepo-FF1E56?style=flat-square&logo=turborepo&logoColor=white)
 ![pnpm](https://img.shields.io/badge/pnpm-F69220?style=flat-square&logo=pnpm&logoColor=white)
 
