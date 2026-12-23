@@ -31,7 +31,7 @@ Links: [willgarrett.io](https://willgarrett.io) · [GitHub](https://github.com/w
 
 | Project | Stack | Description |
 | --- | --- | --- |
-| **[awesome-ai](https://github.com/will-garrett/awesome-ai)** | Python | Curated, automatically validated directory of 545 AI engineering tools across 16 categories. |
+| **[awesome-ai](https://github.com/will-garrett/awesome-ai)** | Python | Curated, automatically validated directory of 561 AI engineering tools across 16 categories. |
 | **[proof-carrying-ontology-rag](https://github.com/will-garrett/proof-carrying-ontology-rag)** | Python | Proof-carrying ontology RAG workbench with LinkML/SHACL validation, Open Ontologies, OntoGPT, Lean 4 derivation certificates, and Arize Phoenix tracing. |
 | **[debugpy-mcp](https://github.com/will-garrett/debugpy-mcp)** | Python | Model Context Protocol server for `debugpy`. Agents use it for interactive Python debugging. |
 | **[agentic-video-clipper](https://github.com/will-garrett/agentic-video-clipper)** | Python | Fully local agentic video and voice clipper. Uses Ollama, VoiceStudio, Orkas VideoStudio, and FFmpeg MCP to generate offline 9:16 highlights. |
@@ -56,6 +56,7 @@ Links: [willgarrett.io](https://willgarrett.io) · [GitHub](https://github.com/w
 
 | Project | Stack | Description |
 | --- | --- | --- |
+| **[awesome-dev-tooling](https://github.com/will-garrett/awesome-dev-tooling)** | Python | Curated, automatically validated directory of 138 developer-tooling projects across 12 categories. |
 | **[geo-tui](https://github.com/will-garrett/geo-tui)** | Python | Terminal UI globe that renders with Braille dots. |
 | **[panda-pigment](https://github.com/will-garrett/panda-pigment)** | Python | Styles Pandas DataFrames in Jupyter notebooks. |
 | **[gmeet-standup-extension](https://github.com/will-garrett/gmeet-standup-extension)** | JavaScript | Google Meet Chrome extension that runs randomized standups. |
