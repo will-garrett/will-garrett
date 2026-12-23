@@ -3,7 +3,7 @@
   Banner image + flat-square badges only.
 -->
 <p align="center">
-  <img src="./assets/banner.jpg" alt="will-garrett — Software & AI Systems" width="100%" />
+  <img src="./assets/banner.jpg" alt="will-garrett, Software and AI Systems" width="100%" />
 </p>
 
 <p align="center">
@@ -17,11 +17,11 @@
 
 ### About
 
-Tech Lead / Engineering Manager, Full Stack Software Engineer, Data Scientist, Systems Architect, and AI/ML Engineer based in **Los Angeles, CA**.
+Tech Lead / Engineering Manager, full stack engineer, data scientist, systems architect, and AI/ML engineer in Los Angeles, CA.
 
-I build agentic systems, distributed services, and thoughtfully engineered open-source tools — from formal verification and RAG workbenches to field-service platforms and observability stacks.
+I build agentic systems, distributed services, and open-source tools. Work includes formal verification, RAG workbenches, field-service platforms, and observability stacks.
 
-**Links:** [willgarrett.io](https://willgarrett.io) · [GitHub](https://github.com/will-garrett) · [Will Save the Podcast](https://www.willsavethepodcast.com)
+Links: [willgarrett.io](https://willgarrett.io) · [GitHub](https://github.com/will-garrett) · [Will Save the Podcast](https://www.willsavethepodcast.com)
 
 ---
 
@@ -31,11 +31,11 @@ I build agentic systems, distributed services, and thoughtfully engineered open-
 
 | Project | Stack | Description |
 | --- | --- | --- |
-| **[awesome-ai](https://github.com/will-garrett/awesome-ai)** | Python | Curated, automatically validated directory of 527+ AI engineering tools across 16 categories (local models, MCPs, coding agents, harness engineering, ontologies, evals, and more). |
-| **[proof-carrying-ontology-rag](https://github.com/will-garrett/proof-carrying-ontology-rag)** | Python | Proof-carrying ontology RAG workbench combining LinkML/SHACL validation, Open Ontologies, OntoGPT, Lean 4 derivation certificates, and Arize Phoenix tracing. |
-| **[debugpy-mcp](https://github.com/will-garrett/debugpy-mcp)** | Python | Model Context Protocol (MCP) server for `debugpy`, giving AI agents interactive Python debugging. |
-| **[agentic-video-clipper](https://github.com/will-garrett/agentic-video-clipper)** | Python | 100% local agentic video & voice clipper combining Ollama, VoiceStudio, Orkas VideoStudio, and FFmpeg MCP for offline 9:16 highlight generation. |
-| **[graia-erp](https://github.com/will-garrett/graia-erp)** | Python | Agentic ERP solution set in the world of Warhammer 40k. |
+| **[awesome-ai](https://github.com/will-garrett/awesome-ai)** | Python | Curated, automatically validated directory of 545 AI engineering tools across 16 categories. |
+| **[proof-carrying-ontology-rag](https://github.com/will-garrett/proof-carrying-ontology-rag)** | Python | Proof-carrying ontology RAG workbench with LinkML/SHACL validation, Open Ontologies, OntoGPT, Lean 4 derivation certificates, and Arize Phoenix tracing. |
+| **[debugpy-mcp](https://github.com/will-garrett/debugpy-mcp)** | Python | Model Context Protocol server for `debugpy`. Agents use it for interactive Python debugging. |
+| **[agentic-video-clipper](https://github.com/will-garrett/agentic-video-clipper)** | Python | Fully local agentic video and voice clipper. Uses Ollama, VoiceStudio, Orkas VideoStudio, and FFmpeg MCP to generate offline 9:16 highlights. |
+| **[graia-erp](https://github.com/will-garrett/graia-erp)** | Python | Agentic ERP set in the Warhammer 40k universe. |
 | **[Will Save the RAG](https://github.com/will-save/will-save-the-rag)** | Python | Retrieval Augmented Generation built from [Will Save the Podcast](https://www.willsavethepodcast.com) transcripts. |
 | **[Will Save the Transcriber](https://github.com/will-save/will-save-the-transcriber)** | Python | Episode transcription scraper for Will Save the Podcast. |
 
@@ -44,17 +44,17 @@ I build agentic systems, distributed services, and thoughtfully engineered open-
 | Project | Stack | Description |
 | --- | --- | --- |
 | **[open-fsm](https://github.com/will-garrett/open-fsm)** | TypeScript · ★4 | Open-source Field Service Management platform. |
-| **[missile-defense-sim](https://github.com/will-garrett/missile-defense-sim)** | Python | Distributed missile attack and defensive counter-battery simulator (Iron Dome-style) built on NATS. |
-| **[otel-distrubuted](https://github.com/will-garrett/otel-distrubuted)** | Python | Distributed messaging service using NATS and ZeroMQ with OpenTelemetry, Prometheus, and Grafana observability. |
-| **[redis-streams-poc](https://github.com/will-garrett/redis-streams-poc)** | Python | Python producer/consumer built on Redis Streams with OpenTelemetry, Grafana, and Jaeger UI. |
+| **[missile-defense-sim](https://github.com/will-garrett/missile-defense-sim)** | Python | Distributed missile attack and defensive counter-battery simulator (Iron Dome style) built on NATS. |
+| **[otel-distrubuted](https://github.com/will-garrett/otel-distrubuted)** | Python | Distributed messaging service using NATS and ZeroMQ with OpenTelemetry, Prometheus, and Grafana. |
+| **[redis-streams-poc](https://github.com/will-garrett/redis-streams-poc)** | Python | Python producer/consumer on Redis Streams with OpenTelemetry, Grafana, and Jaeger UI. |
 
 ### Tools & Experiments
 
 | Project | Stack | Description |
 | --- | --- | --- |
-| **[geo-tui](https://github.com/will-garrett/geo-tui)** | Python | Terminal UI globe using Braille dot rendering. |
-| **[panda-pigment](https://github.com/will-garrett/panda-pigment)** | Python | Styling library for Pandas DataFrames in Jupyter notebooks. |
-| **[gmeet-standup-extension](https://github.com/will-garrett/gmeet-standup-extension)** | JavaScript | Google Meet Chrome extension for running randomized standups. |
+| **[geo-tui](https://github.com/will-garrett/geo-tui)** | Python | Terminal UI globe that renders with Braille dots. |
+| **[panda-pigment](https://github.com/will-garrett/panda-pigment)** | Python | Styles Pandas DataFrames in Jupyter notebooks. |
+| **[gmeet-standup-extension](https://github.com/will-garrett/gmeet-standup-extension)** | JavaScript | Google Meet Chrome extension that runs randomized standups. |
 | **[date-fortune](https://github.com/will-garrett/date-fortune)** | Shell | LLM fortune generator for the calendar year. |
 
 ---
@@ -157,8 +157,3 @@ I build agentic systems, distributed services, and thoughtfully engineered open-
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![GitLab CI](https://img.shields.io/badge/GitLab_CI-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
 
----
-
-<p align="center">
-  <sub>Building systems that scale — and agents that can reason about them.</sub>
-</p>
