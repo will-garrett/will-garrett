@@ -1,13 +1,9 @@
 <!--
   Profile README for github.com/will-garrett
-  Light/dark banner via prefers-color-scheme; flat-square badges only.
+  Banner image + flat-square badges only.
 -->
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-    <img src="./assets/banner-light.svg" alt="William Garrett — Tech Lead, Full Stack, AI/ML, Systems Architecture" width="100%" />
-  </picture>
+  <img src="./assets/banner.jpg" alt="will-garrett — Software & AI Systems" width="100%" />
 </p>
 
 <p align="center">
